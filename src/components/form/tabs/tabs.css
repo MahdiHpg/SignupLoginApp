@@ -1,0 +1,30 @@
+.login-signup-btns {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: start;
+  align-items: start;
+}
+.login-signup-btns button {
+  flex: auto;
+  padding: 10px;
+  border: 1px solid #ccc;
+  transition: all 0.4s ease-in-out;
+}
+.login-signup-btns button.loginTab {
+  color: #000;
+  background-color: green;
+  border-radius: 0 5px 0 0;
+}
+.login-signup-btns button.loginTab:hover {
+  background-color: #00b100 !important;
+}
+.login-signup-btns button.signupTab {
+  color: #000;
+  background-color: goldenrod;
+  border-radius: 5px 0 0 0;
+}
+.login-signup-btns button.signupTab:hover {
+  background-color: #c79b2a !important;
+}

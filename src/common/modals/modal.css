@@ -1,0 +1,65 @@
+.modal-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  position: absolute;
+  top: 50%;
+  right: 50%;
+  transform: translate(50%, -50%);
+  z-index: 5;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 7px;
+}
+.modal {
+  width: 500px;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background-color: aliceblue;
+  border-radius: 7px;
+  padding: 30px 0;
+}
+.modal-footer {
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.modal-footer button {
+  flex: auto;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  transition: all 0.4s ease-in-out;
+}
+.modal-footer .editModalBtn,
+.modal-footer .deleteModalBtn {
+  background-color: green;
+  transition: all 0.4s ease-in-out;
+}
+.modal-footer .editModalBtn:hover,
+.modal-footer .deleteModalBtn:hover {
+  background-color: #00b100 !important;
+}
+.modal-footer .deleteModalBtn {
+  padding: 10px 20px;
+}
+.modal-footer .cancelEditBtn,
+.modal-footer .cancelDeleteBtn {
+  background-color: #ccc;
+}
+.modal-footer .cancelEditBtn:hover,
+.modal-footer .cancelDeleteBtn:hover {
+  background-color: red;
+  transition: all 0.4s ease-in-out;
+}

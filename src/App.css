@@ -1,0 +1,17 @@
+.container {
+  width: 500px;
+  height: auto;
+  display: block;
+}
+
+.card {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: 10px;
+  background-color: aliceblue;
+  border-radius: 8px;
+}
